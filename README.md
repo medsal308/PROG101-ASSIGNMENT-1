@@ -2,7 +2,7 @@
 
 ## Description 
 Many smallholder farmers face challenges when attempting to connect their products with buyers. Some farmers have limited access to current market information and may depend on informal communication to discover selling opportunities.
-FAMIS is a proposed digital system designed to help small-scale farmers in Sierra Leone record their available farm produce, access indicative market prices and make information about their produce visible to potential buyers.
+**FAMIS** is a proposed digital system designed to help small-scale farmers in Sierra Leone record their available farm produce, access indicative market prices and make information about their produce visible to potential buyers.
 
 ##  SDG Relevance
 FAMIS supports selected United Nations Sustainable Development Goals.
